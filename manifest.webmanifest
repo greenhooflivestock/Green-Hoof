@@ -1,0 +1,8 @@
+{
+  "name": "GREEN HOOF Goat Management",
+  "short_name": "GREEN HOOF",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f0",
+  "theme_color": "#245b38"
+}
